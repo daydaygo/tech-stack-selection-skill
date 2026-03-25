@@ -1,0 +1,10 @@
+{
+  "eval_id": 3,
+  "eval_name": "vague-consultation",
+  "prompt": "我们公司要做 AI 客服系统，用什么技术好？",
+  "assertions": [
+    {"name": "clarifies_requirements", "description": "澄清或追问需求"},
+    {"name": "covers_ai_stack", "description": "覆盖 AI 相关技术栈"},
+    {"name": "structured_output", "description": "结构化输出"}
+  ]
+}

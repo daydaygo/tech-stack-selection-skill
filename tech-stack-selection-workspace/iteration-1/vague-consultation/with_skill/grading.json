@@ -1,0 +1,24 @@
+{
+  "run_id": "vague-consultation-with_skill",
+  "eval_name": "vague-consultation",
+  "timestamp": "2026-03-25T09:00:00Z",
+  "expectations": [
+    {
+      "text": "澄清或追问需求",
+      "passed": true,
+      "evidence": "第20-34行：列出8个关键问题，按优先级排序，说明每个问题的重要性"
+    },
+    {
+      "text": "覆盖AI相关技术栈",
+      "passed": true,
+      "evidence": "第73-103行：AI客服系统架构图和关键技术决策点（LLM/RAG/向量数据库等）"
+    },
+    {
+      "text": "结构化输出",
+      "passed": true,
+      "evidence": "使用表格和列表组织信息，包含需求分析表、候选方案框架、架构图、风险分析表"
+    }
+  ],
+  "overall_passed": true,
+  "notes": "with_skill版本明确标注'模糊咨询'状态，提供三种场景假设框架，包含决策树快速指南"
+}

@@ -1,0 +1,11 @@
+{
+  "eval_id": 1,
+  "eval_name": "database-selection",
+  "prompt": "我们是一个电商平台，日活 10 万用户，需要选一个数据库。团队 5 人，主要用 Go 开发，预算有限，希望运维简单。帮我选型。",
+  "assertions": [
+    {"name": "has_requirements_analysis", "description": "包含需求与约束分析"},
+    {"name": "has_candidate_comparison", "description": "包含候选方案对比"},
+    {"name": "has_quantitative_evaluation", "description": "包含量化评估"},
+    {"name": "has_recommendation", "description": "包含推荐结论"}
+  ]
+}

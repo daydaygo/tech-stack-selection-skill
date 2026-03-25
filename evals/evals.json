@@ -1,0 +1,82 @@
+{
+  "skill_name": "tech-stack-selection-skill",
+  "evals": [
+    {
+      "id": 1,
+      "name": "database-selection",
+      "prompt": "我们是一个电商平台，日活 10 万用户，需要选一个数据库。团队 5 人，主要用 Go 开发，预算有限，希望运维简单。帮我选型。",
+      "expected_output": "结构化的选型报告，包含需求分析、候选方案对比、量化评估、推荐结论",
+      "assertions": [
+        {
+          "name": "has_requirements_analysis",
+          "description": "包含需求与约束分析",
+          "check": "输出中包含需求分析或约束分析部分"
+        },
+        {
+          "name": "has_candidate_comparison",
+          "description": "包含候选方案对比",
+          "check": "输出中对比了至少 2 个候选方案"
+        },
+        {
+          "name": "has_quantitative_evaluation",
+          "description": "包含量化评估",
+          "check": "输出中包含评分或量化对比"
+        },
+        {
+          "name": "has_recommendation",
+          "description": "包含推荐结论",
+          "check": "输出中给出明确的推荐方案"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "framework-comparison",
+      "prompt": "Go 语言微服务框架选哪个？go-zero 还是 krill？我们团队 3 人，之前没用过微服务框架。",
+      "expected_output": "针对具体框架的对比分析，考虑团队能力和学习成本",
+      "assertions": [
+        {
+          "name": "compares_specific_frameworks",
+          "description": "对比了用户提到的具体框架",
+          "check": "输出中包含 go-zero 和 krill（或 kratos）的对比"
+        },
+        {
+          "name": "considers_team_capability",
+          "description": "考虑团队能力",
+          "check": "输出中提及团队规模、经验或学习曲线"
+        },
+        {
+          "name": "has_poc_suggestion",
+          "description": "包含 POC 建议",
+          "check": "输出中建议或提及 POC 验证"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "vague-consultation",
+      "prompt": "我们公司要做 AI 客服系统，用什么技术好？",
+      "expected_output": "主动追问需求细节，或基于合理假设给出初步分析",
+      "assertions": [
+        {
+          "name": "clarifies_requirements",
+          "description": "澄清或追问需求",
+          "check": "输出中提及需要确认的关键信息或基于假设进行分析"
+        },
+        {
+          "name": "covers_ai_stack",
+          "description": "覆盖 AI 相关技术栈",
+          "check": "输出中提及 LLM、向量数据库、RAG 或 Agent 相关技术"
+        },
+        {
+          "name": "structured_output",
+          "description": "结构化输出",
+          "check": "输出使用表格或列表形式组织信息"
+        }
+      ],
+      "files": []
+    }
+  ]
+}

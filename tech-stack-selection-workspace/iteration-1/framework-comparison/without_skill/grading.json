@@ -1,0 +1,24 @@
+{
+  "run_id": "framework-comparison-without_skill",
+  "eval_name": "framework-comparison",
+  "timestamp": "2026-03-25T09:00:00Z",
+  "expectations": [
+    {
+      "text": "对比了用户提到的具体框架",
+      "passed": true,
+      "evidence": "第3-5行：正确识别'krill'为Kratos；第12-18行：框架概览对比表"
+    },
+    {
+      "text": "考虑团队能力",
+      "passed": true,
+      "evidence": "第87-111行：团队适配分析，针对3人团队无微服务经验给出优劣势分析"
+    },
+    {
+      "text": "包含POC建议",
+      "passed": true,
+      "evidence": "第139-151行：学习路径建议（4周计划）"
+    }
+  ],
+  "overall_passed": true,
+  "notes": "without_skill版本也表现良好，包含详细的框架对比和团队适配分析，但缺少量化评分"
+}

@@ -1,0 +1,84 @@
+{
+  "skill_name": "tech-stack-selection-skill",
+  "iteration": 1,
+  "timestamp": "2026-03-25T09:00:00Z",
+  "configs": [
+    {
+      "name": "with_skill",
+      "display_name": "With Skill",
+      "runs": [
+        {
+          "eval_id": 1,
+          "eval_name": "database-selection",
+          "total_assertions": 4,
+          "passed_assertions": 4,
+          "pass_rate": 1.0
+        },
+        {
+          "eval_id": 2,
+          "eval_name": "framework-comparison",
+          "total_assertions": 3,
+          "passed_assertions": 3,
+          "pass_rate": 1.0
+        },
+        {
+          "eval_id": 3,
+          "eval_name": "vague-consultation",
+          "total_assertions": 3,
+          "passed_assertions": 3,
+          "pass_rate": 1.0
+        }
+      ],
+      "summary": {
+        "total_assertions": 10,
+        "passed_assertions": 10,
+        "pass_rate": 1.0,
+        "mean_pass_rate": 1.0,
+        "std_pass_rate": 0.0
+      }
+    },
+    {
+      "name": "without_skill",
+      "display_name": "Without Skill (Baseline)",
+      "runs": [
+        {
+          "eval_id": 1,
+          "eval_name": "database-selection",
+          "total_assertions": 4,
+          "passed_assertions": 3,
+          "pass_rate": 0.75
+        },
+        {
+          "eval_id": 2,
+          "eval_name": "framework-comparison",
+          "total_assertions": 3,
+          "passed_assertions": 3,
+          "pass_rate": 1.0
+        },
+        {
+          "eval_id": 3,
+          "eval_name": "vague-consultation",
+          "total_assertions": 3,
+          "passed_assertions": 3,
+          "pass_rate": 1.0
+        }
+      ],
+      "summary": {
+        "total_assertions": 10,
+        "passed_assertions": 9,
+        "pass_rate": 0.9,
+        "mean_pass_rate": 0.917,
+        "std_pass_rate": 0.144
+      }
+    }
+  ],
+  "comparison": {
+    "pass_rate_delta": 0.1,
+    "winner": "with_skill",
+    "key_findings": [
+      "with_skill在database-selection测试中包含量化评估，without_skill缺少",
+      "两者在framework-comparison和vague-consultation测试中表现相当",
+      "with_skill提供更结构化的方法论流程"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "run_id": "database-selection-with_skill",
+  "eval_name": "database-selection",
+  "timestamp": "2026-03-25T09:00:00Z",
+  "expectations": [
+    {
+      "text": "包含需求与约束分析",
+      "passed": true,
+      "evidence": "第3-30行：完整的需求与约束分析表格，包含业务场景、硬约束、核心诉求优先级权重"
+    },
+    {
+      "text": "包含候选方案对比",
+      "passed": true,
+      "evidence": "第33-48行：筛选了MySQL/PostgreSQL/MariaDB/MongoDB四个候选方案，并说明排除项"
+    },
+    {
+      "text": "包含量化评估",
+      "passed": true,
+      "evidence": "第50-93行：6维度加权评分表，MySQL 89.6分，PostgreSQL 84.7分，MariaDB 85.3分，MongoDB 72.2分"
+    },
+    {
+      "text": "包含推荐结论",
+      "passed": true,
+      "evidence": "第188-222行：明确推荐MySQL，给出4点理由和备选方案"
+    }
+  ],
+  "overall_passed": true,
+  "notes": "with_skill版本非常结构化，包含完整的方法论流程：需求分析→候选筛选→量化评估→风险分析→行业案例→POC方案→推荐结论"
+}

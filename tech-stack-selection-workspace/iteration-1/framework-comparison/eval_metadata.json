@@ -1,0 +1,10 @@
+{
+  "eval_id": 2,
+  "eval_name": "framework-comparison",
+  "prompt": "Go 语言微服务框架选哪个？go-zero 还是 krill？我们团队 3 人，之前没用过微服务框架。",
+  "assertions": [
+    {"name": "compares_specific_frameworks", "description": "对比了用户提到的具体框架"},
+    {"name": "considers_team_capability", "description": "考虑团队能力"},
+    {"name": "has_poc_suggestion", "description": "包含 POC 建议"}
+  ]
+}

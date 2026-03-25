@@ -1,0 +1,24 @@
+{
+  "run_id": "framework-comparison-with_skill",
+  "eval_name": "framework-comparison",
+  "timestamp": "2026-03-25T09:00:00Z",
+  "expectations": [
+    {
+      "text": "对比了用户提到的具体框架",
+      "passed": true,
+      "evidence": "第27-45行：对比go-zero和Kratos（正确识别'krill'为Kratos），包含核心特性对比表"
+    },
+    {
+      "text": "考虑团队能力",
+      "passed": true,
+      "evidence": "第15-20行：明确标注团队3人、无微服务框架经验；第144-161行：推荐理由包含'小团队友好'"
+    },
+    {
+      "text": "包含POC建议",
+      "passed": true,
+      "evidence": "第122-137行：POC方案包含验证目标、验证内容、时间建议"
+    }
+  ],
+  "overall_passed": true,
+  "notes": "with_skill版本正确识别用户拼写错误(krill→Kratos)，包含量化评分(96 vs 92)，POC方案具体可执行"
+}

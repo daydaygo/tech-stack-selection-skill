@@ -1,0 +1,24 @@
+{
+  "run_id": "vague-consultation-without_skill",
+  "eval_name": "vague-consultation",
+  "timestamp": "2026-03-25T09:00:00Z",
+  "expectations": [
+    {
+      "text": "澄清或追问需求",
+      "passed": true,
+      "evidence": "第7-27行：列出4类必须澄清的问题（业务规模/功能需求/数据安全/团队能力）"
+    },
+    {
+      "text": "覆盖AI相关技术栈",
+      "passed": true,
+      "evidence": "第29-81行：技术框架分层架构图，LLM选择对比表，不同规模场景的技术栈建议"
+    },
+    {
+      "text": "结构化输出",
+      "passed": true,
+      "evidence": "使用表格和列表组织，包含问题清单、架构图、决策对比表"
+    }
+  ],
+  "overall_passed": true,
+  "notes": "without_skill版本也正确处理了模糊需求，提供了清晰的架构框架和决策建议"
+}

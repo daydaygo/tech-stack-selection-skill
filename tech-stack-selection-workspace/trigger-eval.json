@@ -1,0 +1,22 @@
+[
+  {"query": "我们要做一个新项目，需要选数据库，日活大概几万用户，团队5个人，用什么数据库好？", "should_trigger": true},
+  {"query": "Go语言开发微服务，go-zero和kratos选哪个？我们团队3人，之前没用过微服务框架", "should_trigger": true},
+  {"query": "公司要做AI客服系统，用什么技术栈？", "should_trigger": true},
+  {"query": "PostgreSQL和MySQL哪个更适合电商场景？", "should_trigger": true},
+  {"query": "Redis和Memcached做缓存哪个好？", "should_trigger": true},
+  {"query": "我们想用Kubernetes部署，但是不知道怎么选容器运行时", "should_trigger": true},
+  {"query": "技术架构设计，需要选型消息队列，RabbitMQ还是Kafka？", "should_trigger": true},
+  {"query": "帮我对比一下React和Vue，看哪个更适合我们项目", "should_trigger": true},
+  {"query": "写一个快速排序算法", "should_trigger": false},
+  {"query": "这个bug怎么修？代码报错了", "should_trigger": false},
+  {"query": "帮我重构一下这个函数", "should_trigger": false},
+  {"query": "解释一下什么是微服务", "should_trigger": false},
+  {"query": "git push失败了怎么办", "should_trigger": false},
+  {"query": "怎么看GitHub上的开源项目代码？", "should_trigger": false},
+  {"query": "我们的系统性能很差，怎么优化？", "should_trigger": false},
+  {"query": "团队想统一代码风格，有什么工具推荐？", "should_trigger": true},
+  {"query": "现在流行什么前端框架？", "should_trigger": true},
+  {"query": "我们是初创公司，技术栈怎么选？", "should_trigger": true},
+  {"query": "这个SQL查询太慢了，帮我优化一下", "should_trigger": false},
+  {"query": "要做一个高并发的抢购系统，技术方案怎么设计？", "should_trigger": true}
+]
